@@ -10,7 +10,6 @@ This project contains some examples of how use TDD with Ruby on Rails.
 ## Used technologies
 
 The main technologies and Rails gems used in this project are:
-
 ### Development
 * [Rails 5](http://rubyonrails.org/) - a web-application framework that includes everything needed to create 
 database-backed web applications according to the Model-View-Controller (MVC) pattern.
